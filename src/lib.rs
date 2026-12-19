@@ -26,7 +26,7 @@ fn resnet_post_process(ptr: Vec<usize>, batch_size: usize, image_size: Vec<usize
             image_size_arr = image_size.try_into().unwrap();
         }
         _ => {
-            eprintln!("need 3 items.");
+            eprintln!("need 2 items.");
             panic!()
         }
     }
